@@ -29,12 +29,12 @@ Fill in the .env file with the two keys from the workshop:
 
 Run the following command, then use the arrow keys to select `API Key` as the auth method. Paste your Braintrust API key to create the new login.
 ```bash
-bt auth login
+bt login
 ```
 
 Quickly verify a new profile was successfully created.
 ```bash
-bt auth profiles
+bt profiles list
 ```
 You should see an output like `✓ workshop-advanced-tracing — api_key — org: workshop-advanced-tracing — sk-****gYyeM`.
 

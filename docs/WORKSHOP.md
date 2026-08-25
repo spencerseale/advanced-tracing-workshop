@@ -33,10 +33,10 @@ curl -fsSL https://bt.dev/cli/install.sh | bash
 bt --version
 
 # Authenticate using API key provided in workshop
-bt auth login
+bt login
 
 # verify profile listed 
-bt auth profiles
+bt profiles list
 
 # --- session exports (the bt CLI reads these; no --env-file needed) ---
 # pins the workshop-advanced-tracing org (your profile maps to it)
